@@ -14,10 +14,10 @@ Dans ce défi, nous vous demandons de construire un modèle prédictif qui répo
 ## Quelles données vais-je utiliser dans cette compétition ?
 Dans le cadre de ce concours, vous aurez accès à deux ensembles de données similaires contenant des informations sur les passagers telles que le nom, l'âge, le sexe, la classe socio-économique, etc. L'un des ensembles de données s'intitule train.csvet l'autre test.csv.
 
-Train.csvcontiendra les détails d'un sous-ensemble des passagers à bord (891 pour être exact) et, plus important encore, révélera s'ils ont survécu ou non, également connu sous le nom de « vérité terrain ».
+Train.csvcontiendra les détails d'un sous-ensemble des passagers à bord (891 pour être exact) et, plus important encore, révélera s'ils ont survécu ou non, également connu sous le nom de **« vérité terrain »**.
 
-L' test.csvensemble de données contient des informations similaires, mais ne révèle pas la situation réelle de chaque passager. C'est à vous de prédire ces résultats.
+Le fichier **test.csv** est ensemble de données contient des informations similaires, mais ne révèle pas la situation réelle de chaque passager. C'est à vous de prédire ces résultats.
 
 En utilisant les tendances que vous trouvez dans les train.csvdonnées, prédisez si les 418 autres passagers à bord (trouvés dans test.csv) ont survécu.
 
-Consultez l' onglet « Données » pour explorer les jeux de données plus en détail. Une fois que vous estimez avoir créé un modèle performant, soumettez-le sur Kaggle pour voir son classement par rapport aux autres participants.
+Consultez l' onglet **« Données »** pour explorer les jeux de données plus en détail. Une fois que vous estimez avoir créé un modèle performant, soumettez-le sur Kaggle pour voir son classement par rapport aux autres participants.
